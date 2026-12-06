@@ -187,6 +187,7 @@ PORTFOLIO_DATA = {
             "image_alt": "Savora smart restaurant management interface",
             "github_url": "https://github.com/Tanvi-1310/Savora",
             "demo_url": "https://savora-xi-gilt.vercel.app/",
+            "demo_label": "Frontend Preview",
             "is_featured": False
         },
         {

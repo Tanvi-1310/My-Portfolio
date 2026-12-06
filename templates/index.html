@@ -235,7 +235,7 @@
                     <div class="project-links-row">
                         {% if project.demo_url %}
                         <a href="{{ project.demo_url }}" target="_blank" rel="noopener noreferrer" class="btn-link btn-link-primary">
-                            <span>Live Demo ↗</span>
+                            <span>{{ project.demo_label | default('Live Demo') }} ↗</span>
                         </a>
                         {% endif %}
                         
